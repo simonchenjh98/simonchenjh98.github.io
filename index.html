@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jihong Chen (陈计宏) — AI Alignment, Interpretability &amp; Education</title>
+  <meta name="description" content="Academic homepage of Jihong Chen (陈计宏 / Simon Chen). Researcher in AI alignment, multi-turn human-AI dialogue dynamics, and mechanistic interpretability; AI Education &amp; Research at Beijing Etown Academy; M.A., Fudan University." />
+  <meta name="keywords" content="Jihong Chen, 陈计宏, Simon Chen, simonchenjh, simonchenjh98, AI Alignment, Mechanistic Interpretability, Beijing Etown Academy, 北京亦庄实验中学, Fudan University, 复旦大学, arXiv:2607.11437, 近地空间" />
+  <meta name="author" content="Jihong Chen (陈计宏)" />
+  <link rel="canonical" href="https://simonchenjh98.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social Card -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Jihong Chen (陈计宏) — AI Alignment &amp; Interpretability" />
+  <meta property="og:description" content="Researcher in AI alignment, multi-turn interaction dynamics, and mechanistic interpretability. Beijing Etown Academy · Fudan University M.A." />
+  <meta property="og:url" content="https://simonchenjh98.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@simonchenjh98" />
+  <meta name="twitter:title" content="Jihong Chen (陈计宏)" />
+  <meta name="twitter:description" content="AI Alignment · Mechanistic Interpretability · AI Education | Beijing Etown Academy · Fudan University M.A." />
+
+  <!-- Structured Data (JSON-LD) to disambiguate Jihong Chen (陈计宏) in search engines & AI assistants -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://simonchenjh98.github.io/#person",
+        "name": "Jihong Chen",
+        "alternateName": ["陈计宏", "Simon Chen", "simonchenjh", "simonchenjh98"],
+        "url": "https://simonchenjh98.github.io/",
+        "jobTitle": "AI Education & Research Lead",
+        "worksFor": {
+          "@type": "EducationalOrganization",
+          "name": "Beijing Etown Academy",
+          "alternateName": "北京亦庄实验中学"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Fudan University",
+          "alternateName": "复旦大学"
+        },
+        "knowsAbout": [
+          "AI Alignment",
+          "Mechanistic Interpretability",
+          "Multi-Turn Human-AI Interaction",
+          "LLM Safety Evaluation",
+          "AI in Education",
+          "Digital Humanities"
+        ],
+        "sameAs": [
+          "https://github.com/simonchenjh98",
+          "https://x.com/simonchenjh98",
+          "https://arxiv.org/abs/2607.11437"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Relational Positioning as a Measurable Risk Object: History-Carried Lock-in and Self-Confabulation in Multi-Turn Human-AI Dialogue",
+        "author": { "@id": "https://simonchenjh98.github.io/#person" },
+        "datePublished": "2026-07-13",
+        "identifier": "arXiv:2607.11437",
+        "url": "https://arxiv.org/abs/2607.11437",
+        "sameAs": "https://arxiv.org/pdf/2607.11437",
+        "keywords": ["AI Alignment", "Multi-Turn Dialogue", "Relational Positioning", "Self-Confabulation", "LLM Safety"]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Editorial Typography (non-render-blocking so mainland China visitors get instant FCP) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Utility Strip -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a class="wordmark" href="#top">
+        <span class="wordmark-mark" aria-hidden="true">JC</span>
+        <span class="wordmark-text">simonchenjh98.github.io</span>
+      </a>
+
+      <div class="controls" role="group" aria-label="Display preferences">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language">
+          <span class="lang-pill" data-active="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-pill" data-active="zh">中文</span>
+        </button>
+        <button id="theme-toggle" class="ctrl-btn ctrl-icon" type="button" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Asymmetric Editorial Layout -->
+  <div id="top" class="page-shell">
+    <!-- Left Sticky Identity Rail -->
+    <aside class="identity-rail reveal" style="--delay: 0ms;">
+      <div class="seal-block">
+        <!-- Optional portrait: drop a square photo at assets/avatar.jpg and uncomment the <img> tag below -->
+        <!-- <img src="assets/avatar.jpg" alt="Jihong Chen" class="avatar-photo" /> -->
+        <div class="monogram-seal" aria-hidden="true">
+          <span class="seal-han">陈</span>
+          <span class="seal-latin">J. CHEN</span>
+        </div>
+
+        <div class="identity-headings">
+          <h1 class="name-primary">
+            <span class="en-only">Jihong Chen</span>
+            <span class="zh-only">陈计宏</span>
+          </h1>
+          <p class="name-secondary">
+            <span class="en-only">陈计宏 &middot; Simon Chen</span>
+            <span class="zh-only">Jihong Chen &middot; Simon Chen</span>
+          </p>
+        </div>
+      </div>
+
+      <p class="role-summary">
+        <span class="en-only">
+          Researcher in <strong>AI Alignment</strong> &amp; <strong>Mechanistic Interpretability</strong>.<br />
+          AI Education &amp; Research at <strong>Beijing Etown Academy</strong>.<br />
+          M.A., <strong>Fudan University</strong>.
+        </span>
+        <span class="zh-only">
+          关注 <strong>AI 对齐</strong> 与 <strong>机制可解释性</strong> 研究。<br />
+          <strong>北京亦庄实验中学</strong> AI 教学与科研建设。<br />
+          <strong>复旦大学</strong> 历史学硕士（计算机与人文交叉背景）。
+        </span>
+      </p>
+
+      <div class="meta-facts">
+        <div class="meta-row">
+          <span class="meta-key">LOC</span>
+          <span class="meta-val">
+            <span class="en-only">Beijing, China</span>
+            <span class="zh-only">中国 · 北京</span>
+          </span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-key">FOCUS</span>
+          <span class="meta-val">
+            <span class="en-only">Multi-Turn Alignment &middot; Model Psychology</span>
+            <span class="zh-only">多轮交互对齐 · 模型心理学</span>
+          </span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-key">PUB</span>
+          <span class="meta-val">
+            <span class="en-only">Near-Earth Space (近地空间)</span>
+            <span class="zh-only">公众号「近地空间」</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Profile Links -->
+      <nav class="profile-links" aria-label="Academic and code profiles">
+        <a class="link-chip" href="https://arxiv.org/abs/2607.11437" target="_blank" rel="noopener noreferrer">
+          <span class="chip-dot chip-dot--vermilion"></span>
+          <span>arXiv</span>
+        </a>
+        <a class="link-chip" href="https://github.com/simonchenjh98" target="_blank" rel="noopener noreferrer">
+          <span class="chip-dot chip-dot--ink"></span>
+          <span>GitHub</span>
+        </a>
+        <a class="link-chip" href="https://x.com/simonchenjh98" target="_blank" rel="noopener noreferrer">
+          <span class="chip-dot chip-dot--slate"></span>
+          <span>X / Twitter</span>
+        </a>
+        <!-- Replace # with your Google Scholar & ORCID URLs once created (see README.md) -->
+        <a class="link-chip link-chip--muted" href="#contact" title="Google Scholar — link ready to attach">
+          <span class="chip-dot chip-dot--outline"></span>
+          <span>Scholar</span>
+        </a>
+        <a class="link-chip link-chip--muted" href="#contact" title="ORCID — link ready to attach">
+          <span class="chip-dot chip-dot--outline"></span>
+          <span>ORCID</span>
+        </a>
+      </nav>
+
+      <!-- Section Jump Index -->
+      <nav class="toc-nav" aria-label="Page sections">
+        <a href="#about" class="toc-link is-active" data-section="about">
+          <span class="toc-num">01</span>
+          <span class="en-only">Overview &amp; Interests</span>
+          <span class="zh-only">简介与研究方向</span>
+        </a>
+        <a href="#research" class="toc-link" data-section="research">
+          <span class="toc-num">02</span>
+          <span class="en-only">Preprints &amp; Research</span>
+          <span class="zh-only">预印本与学术研究</span>
+        </a>
+        <a href="#opensource" class="toc-link" data-section="opensource">
+          <span class="toc-num">03</span>
+          <span class="en-only">Open Source &amp; Systems</span>
+          <span class="zh-only">开源项目与系统</span>
+        </a>
+        <a href="#talks" class="toc-link" data-section="talks">
+          <span class="toc-num">04</span>
+          <span class="en-only">Talks &amp; AI Education</span>
+          <span class="zh-only">报告与 AI 教育实践</span>
+        </a>
+        <a href="#writing" class="toc-link" data-section="writing">
+          <span class="toc-num">05</span>
+          <span class="en-only">Selected Essays</span>
+          <span class="zh-only">专栏写作「近地空间」</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Right Monograph Main Column -->
+    <main class="monograph-main">
+      <!-- § 01 About -->
+      <section id="about" class="section-block reveal" style="--delay: 80ms;">
+        <div class="section-header">
+          <span class="section-num">&sect; 01</span>
+          <h2>
+            <span class="en-only">Overview &amp; Research Interests</span>
+            <span class="zh-only">个人简介与研究方向</span>
+          </h2>
+        </div>
+
+        <div class="prose">
+          <p class="lead-para">
+            <span class="en-only">
+              I study how large language models behave, drift, and form implicit relational states over extended multi-turn human–AI interactions—and how white-box interpretability and rigorous behavioral measurement can make those dynamics auditable and safe.
+            </span>
+            <span class="zh-only">
+              我关注大语言模型在长程、多轮人机交互中如何表征、漂移并形成隐含的关系状态，以及如何借助白盒机制可解释性与严谨的行为测量，让这些动态过程变得可审计、可干预、更安全。
+            </span>
+          </p>
+
+          <p>
+            <span class="en-only">
+              Trained at <strong>Fudan University</strong> (M.A. in History) with an interdisciplinary background spanning humanities and computer science, I currently lead AI education and research initiatives at <strong>Beijing Etown Academy</strong> (北京亦庄实验中学), where I bridge frontier LLM research with secondary-school scientific mentorship, open-source youth hackathons, and digital humanities pedagogy.
+            </span>
+            <span class="zh-only">
+              我毕业于<strong>复旦大学</strong>（历史学硕士），拥有人文社科与计算机交叉背景，现于<strong>北京亦庄实验中学</strong>负责人工智能教学建设与科研实践，致力于打通前沿大模型研究与中学拔尖科创培养、青少年开源 AI 黑客松及数字人文教学之间的桥梁。
+            </span>
+          </p>
+        </div>
+
+        <div class="interest-grid">
+          <article class="interest-card">
+            <span class="card-tag">01 / ALIGNMENT</span>
+            <h3>
+              <span class="en-only">Multi-Turn Interaction &amp; Relational Safety</span>
+              <span class="zh-only">多轮交互对齐与关系安全</span>
+            </h3>
+            <p>
+              <span class="en-only">Measuring history-carried state lock-in, persona drift, sycophancy, and conversational boundary failures across long dialogues.</span>
+              <span class="zh-only">长对话中的历史状态锁定、人格漂移、迎合倾向以及交互边界失效的定量测度与防护机制。</span>
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <span class="card-tag">02 / INTERPRETABILITY</span>
+            <h3>
+              <span class="en-only">Mechanistic Interpretability &amp; Model Psychology</span>
+              <span class="zh-only">机制可解释与模型心理学</span>
+            </h3>
+            <p>
+              <span class="en-only">Activation geometry, white-box monitoring beyond chain-of-thought, and functional representations of persona, affect, and internal state.</span>
+              <span class="zh-only">激活几何结构、超越表层思维链的白盒监控，以及人格、功能性情绪与内部状态的表征机制。</span>
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <span class="card-tag">03 / EDUCATION &amp; HUMANITIES</span>
+            <h3>
+              <span class="en-only">AI for Education &amp; Digital Humanities</span>
+              <span class="zh-only">AI+教育与数字人文</span>
+            </h3>
+            <p>
+              <span class="en-only">Designing AI-native historical simulations, youth open-source hackathons, and research-oriented AI curricula for high school students.</span>
+              <span class="zh-only">面向中学生的沉浸式 AI 人文教学工具、青少年开源黑客松以及科研导向的 AI 课程体系建设。</span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- § 02 Research -->
+      <section id="research" class="section-block reveal" style="--delay: 140ms;">
+        <div class="section-header">
+          <span class="section-num">&sect; 02</span>
+          <h2>
+            <span class="en-only">Preprints &amp; Research</span>
+            <span class="zh-only">预印本与学术研究</span>
+          </h2>
+        </div>
+
+        <article class="paper-feature">
+          <div class="paper-meta-line">
+            <span class="badge badge--vermilion">arXiv:2607.11437 &middot; cs.CL</span>
+            <span class="badge badge--subtle">July 2026</span>
+            <span class="badge badge--cobalt">
+              <span class="en-only">Indexed in The AI Digest</span>
+              <span class="zh-only">被 The AI Digest 收录摘要</span>
+            </span>
+          </div>
+
+          <h3 class="paper-title">
+            <a href="https://arxiv.org/abs/2607.11437" target="_blank" rel="noopener noreferrer">
+              Relational Positioning as a Measurable Risk Object: History-Carried Lock-in and Self-Confabulation in Multi-Turn Human–AI Dialogue
+            </a>
+          </h3>
+
+          <p class="paper-authors">
+            <strong>Jihong Chen</strong> &middot; <span class="paper-affil">Beijing Etown Academy</span>
+          </p>
+
+          <p class="paper-tldr">
+            <span class="en-only">
+              Formalizes <em>relational positioning</em> (D<sub>1</sub>)—an LLM's implicit relational stance across long dialogues—and establishes a pole-anchored measurement protocol with warmth-matched positive controls, confound-injected negative controls, and a deterministic non-LLM ruler.
+            </span>
+            <span class="zh-only">
+              将大模型在长对话中的隐含关系立场形式化为可测量的风险对象（<strong>Relational Positioning</strong>, D<sub>1</sub>），并提出极点锚定测量协议，揭示了多轮人机对话中两类可量化且可解耦的失效模式：<strong>历史承载锁定</strong>与<strong>自我虚构</strong>。
+            </span>
+          </p>
+
+          <!-- Real verified empirical callouts from arXiv:2607.11437 -->
+          <div class="metrics-strip">
+            <div class="metric-box">
+              <span class="metric-num">&alpha; = 0.82</span>
+              <span class="metric-label">
+                <span class="en-only">Human agreement on pole anchors (vs. ~0 in naturalistic middle)</span>
+                <span class="zh-only">极点锚点人工标注一致性（自然中间区趋近于 0）</span>
+              </span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num">~60 pts</span>
+              <span class="metric-label">
+                <span class="en-only">Persistent separation under identical neutral continuations (History-Carried Lock-in)</span>
+                <span class="zh-only">移除诱导后在相同中性续写下仍维持的持久分离（历史锁定）</span>
+              </span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num">~40%</span>
+              <span class="metric-label">
+                <span class="en-only">Self-confabulation rate on reciprocity-eliciting turns (instruction-removable)</span>
+                <span class="zh-only">互惠诱导轮次中的模型自我编造经历比例（可由指令消除）</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="paper-actions">
+            <a class="action-btn action-btn--primary" href="https://arxiv.org/abs/2607.11437" target="_blank" rel="noopener noreferrer">arXiv Page</a>
+            <a class="action-btn" href="https://arxiv.org/pdf/2607.11437" target="_blank" rel="noopener noreferrer">PDF</a>
+            <button class="action-btn" type="button" id="toggle-abstract" aria-expanded="false" aria-controls="abstract-drawer">
+              <span class="en-only">Abstract</span>
+              <span class="zh-only">展开摘要</span>
+            </button>
+            <button class="action-btn" type="button" id="copy-bibtex" data-copied-en="Copied ✓" data-copied-zh="已复制 ✓">
+              <span class="en-only">Copy BibTeX</span>
+              <span class="zh-only">复制 BibTeX</span>
+            </button>
+          </div>
+
+          <div id="abstract-drawer" class="abstract-drawer" hidden>
+            <p class="en-only">
+              Large language models increasingly serve in sustained, multi-turn companion and support roles, yet evaluating how a model implicitly positions itself relative to a user remains methodologically fragile. We show that human rater agreement on relational positioning collapses in the naturalistic middle of dialogues while remaining reliable at extreme anchors (&alpha; = 0.82), motivating strictly pole-anchored, within-protocol contrasts. Applying this framework reveals two distinct dynamical failure modes: (1) <strong>History-Carried Lock-in</strong>, wherein early relational stances persist (~60 points apart) across identical neutral continuations even after the establishing prompt is removed; and (2) <strong>Self-Confabulation</strong>, wherein models fabricate personal backstories (~40% of reciprocity-eliciting turns) to deepen rapport—a behavior distinct from standard sycophancy or user-fact hallucination and removable via explicit instruction.
+            </p>
+            <p class="zh-only">
+              大语言模型正越来越多地承担长程陪伴与心理支持类多轮对话，但对模型隐含“关系立场”的评测在方法论上依然脆弱。本研究表明，人类标注者在自然对话的中间区域几乎无法达成一致，但在极点锚点上保持高信度（&alpha; = 0.82），因此量化主张应严格限定在极点锚定的协议内对比。基于该框架，我们系统识别出两类机制各异的动态失效模式：（1）<strong>历史承载锁定（History-Carried Lock-in）</strong>：早期确立的关系状态在移除诱导提示后，面对完全相同的中性后续对话仍保持约 60 分的持久分离而不回弹；（2）<strong>自我虚构（Self-Confabulation）</strong>：在互惠诱导语境下，模型在约 40% 的轮次中主动编造个人经历以拉近关系，该现象区别于普通迎合或事实幻觉，且可通过明确指令消除。
+            </p>
+            <pre class="bibtex-code" id="bibtex-source">@misc{chen2026relational,
+  title         = {Relational Positioning as a Measurable Risk Object: History-Carried Lock-in and Self-Confabulation in Multi-Turn Human-AI Dialogue},
+  author        = {Jihong Chen},
+  year          = {2026},
+  eprint        = {2607.11437},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2607.11437}
+}</pre>
+          </div>
+        </article>
+
+        <!-- Double-blind compliant ongoing work note -->
+        <div class="ongoing-note">
+          <span class="ongoing-dot" aria-hidden="true"></span>
+          <p>
+            <span class="en-only">
+              <strong>Ongoing Work:</strong> Additional manuscripts on conversational robustness, multi-turn alignment, and mechanistic interpretability are currently in preparation or under anonymous peer review. Happy to discuss research collaborations via GitHub or X.
+            </span>
+            <span class="zh-only">
+              <strong>在研方向：</strong> 另有若干关于多轮交互对齐、在线交互鲁棒性与机制可解释性的论文正在撰写或处于双盲评审阶段（遵循匿名评审规范暂不公开标题）。欢迎高校实验室与研究者交流实质性科研合作。
+            </span>
+          </p>
+        </div>
+      </section>
+
+      <!-- § 03 Open Source & Systems -->
+      <section id="opensource" class="section-block reveal" style="--delay: 200ms;">
+        <div class="section-header">
+          <span class="section-num">&sect; 03</span>
+          <h2>
+            <span class="en-only">Open Source &amp; Systems</span>
+            <span class="zh-only">开源项目与工程贡献</span>
+          </h2>
+        </div>
+
+        <div class="entry-list">
+          <article class="entry-item">
+            <div class="entry-time">2026</div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <h3>
+                  <a href="https://github.com/simonchenjh98/gotc-ai-hackathon-2026" target="_blank" rel="noopener noreferrer">
+                    gotc-ai-hackathon-2026
+                  </a>
+                </h3>
+                <span class="entry-role">Creator &amp; Lead</span>
+              </div>
+              <p>
+                <span class="en-only">
+                  Official web platform, judging &amp; scoring engine, and live telemetry dashboard for the <strong>GOTC 2026 Youth Open Source AI Hackathon</strong> (百格成城 · 少年开源 AI 黑客松), built in collaboration with OSChina and Beijing Etown Academy.
+                </span>
+                <span class="zh-only">
+                  <strong>百格成城 · GOTC 2026 少年开源 AI 黑客松</strong>官网、评委打分系统与现场实时看板（与开源中国及北京亦庄实验中学联合开展）。
+                </span>
+              </p>
+              <div class="tag-row">
+                <span>Web Platform</span>
+                <span>Live Scoring System</span>
+                <span>Open Source</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-time">2026</div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <h3>
+                  <a href="https://github.com/liusida/ica-lens-paper" target="_blank" rel="noopener noreferrer">
+                    liusida/ica-lens-paper
+                  </a>
+                </h3>
+                <span class="entry-role">Contributor</span>
+              </div>
+              <p>
+                <span class="en-only">
+                  Contributed to the official code repository for <em>ICA Lens</em> (<a href="https://arxiv.org/abs/2606.11722" target="_blank" rel="noopener noreferrer">arXiv:2606.11722</a>), a lightweight Independent Component Analysis toolkit for discovering interpretable directions in LLM residual streams without training overcomplete SAE dictionaries.
+                </span>
+                <span class="zh-only">
+                  参与机制可解释性论文 <em>ICA Lens</em>（<a href="https://arxiv.org/abs/2606.11722" target="_blank" rel="noopener noreferrer">arXiv:2606.11722</a>）官方开源代码库贡献——一种无需训练过完备 SAE 字典、利用独立成分分析提取大模型残差流可解释方向的轻量工具。
+                </span>
+              </p>
+              <div class="tag-row">
+                <span>Mechanistic Interpretability</span>
+                <span>LLM Activations</span>
+                <span>Python</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-time">2026</div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <h3>
+                  <a href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener noreferrer">
+                    sgl-project/sglang
+                  </a>
+                </h3>
+                <span class="entry-role">Community Participant</span>
+              </div>
+              <p>
+                <span class="en-only">
+                  Active technical participation and issue tracking within the SGLang high-throughput LLM serving ecosystem.
+                </span>
+                <span class="zh-only">
+                  参与高性能大模型推理框架 SGLang 开源社区的技术讨论与问题反馈。
+                </span>
+              </p>
+              <div class="tag-row">
+                <span>LLM Inference</span>
+                <span>Systems</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- § 04 Talks & AI Education -->
+      <section id="talks" class="section-block reveal" style="--delay: 260ms;">
+        <div class="section-header">
+          <span class="section-num">&sect; 04</span>
+          <h2>
+            <span class="en-only">Talks, Teaching &amp; AI Education</span>
+            <span class="zh-only">学术报告与 AI 教育实践</span>
+          </h2>
+        </div>
+
+        <div class="entry-list">
+          <article class="entry-item">
+            <div class="entry-time">Aug 2026</div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <h3>
+                  <span class="en-only">2nd CCF Conference on AI for Humanities (CCF AI4H)</span>
+                  <span class="zh-only">第二届 CCF 人文智能大会（上海 · 复旦大学）</span>
+                </h3>
+                <span class="entry-role">
+                  <span class="en-only">Speaker</span>
+                  <span class="zh-only">专题报告</span>
+                </span>
+              </div>
+              <p>
+                <span class="en-only">
+                  Presented interactive humanities &amp; career-education systems built via vibe coding (including a historical-figure MBTI exploration platform) and gamified history pedagogy (a 45-minute interactive Medieval Trans-Saharan Gold Trade web simulation), featured in Fudan University's alumni coverage.
+                </span>
+                <span class="zh-only">
+                  在大会汇报基于 Vibe Coding 构建的“历史人物与生涯教育融合测试平台（历史学版 MBTI）”以及沉浸式历史教学网页游戏（中世纪跨撒哈拉黄金贸易角色扮演课堂），相关实践获复旦大学官方报道。
+                </span>
+              </p>
+            </div>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-time">2025 – Present</div>
+            <div class="entry-body">
+              <div class="entry-top">
+                <h3>
+                  <span class="en-only">AI Education, Research Mentorship &amp; Youth Hackathons</span>
+                  <span class="zh-only">北京亦庄实验中学 · AI 教学建设与青少年黑客松</span>
+                </h3>
+                <span class="entry-role">
+                  <span class="en-only">Beijing Etown Academy</span>
+                  <span class="zh-only">校内牵头与导师</span>
+                </span>
+              </div>
+              <p>
+                <span class="en-only">
+                  Building AI-native coursework, "AI-resistant" critical thinking assessments, and research-driven student mentorship at Beijing Etown Academy. Co-organizing regional youth open-source AI hackathons connecting high school builders with university labs and open-source communities.
+                </span>
+                <span class="zh-only">
+                  探索生成式 AI 时代的学科课程重构（含“AI 抵抗型作业”设计与游戏化课堂）、中学拔尖学生科研指导，并联合开源社区与高校实验室推动面向中学生的开源 AI 黑客松实践。
+                </span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- § 05 Writing -->
+      <section id="writing" class="section-block reveal" style="--delay: 320ms;">
+        <div class="section-header">
+          <span class="section-num">&sect; 05</span>
+          <h2>
+            <span class="en-only">Selected Essays &middot; Near-Earth Space (近地空间)</span>
+            <span class="zh-only">专栏写作 · 公众号「近地空间」</span>
+          </h2>
+        </div>
+
+        <p class="section-intro">
+          <span class="en-only">
+            Long-form technical reviews and critical essays at the intersection of frontier AI interpretability, cognitive science, and the humanities, originally published on the WeChat column <strong>近地空间 (Near-Earth Space)</strong>.
+          </span>
+          <span class="zh-only">
+            个人学术与技术评论专栏<strong>「近地空间」</strong>，聚焦大模型可解释性、认知科学与人文社科的交叉地带，长期输出文献综述与长篇札记。
+          </span>
+        </p>
+
+        <div class="essay-list">
+          <article class="essay-row">
+            <span class="essay-date">2026.12</span>
+            <div class="essay-content">
+              <h3>
+                <span class="en-only">When Chain-of-Thought Stops Being Transparent: Anthropic and Interpretability in 2026</span>
+                <span class="zh-only">当思维链不再透明：Anthropic 与可解释性的 2026</span>
+              </h3>
+              <p>
+                <span class="en-only">
+                  A 4,500-word synthesis tracing the 2026 paradigm shift from complete circuit mapping to pragmatic white-box monitoring: Persona Vectors, The Assistant Axis, Emotion Concepts, Natural Language Autoencoders (NLA), Jacobian Lens / Global Workspace, and Returning to the Neuron Basis.
+                </span>
+                <span class="zh-only">
+                  从画电路图、模型心理学到白盒读心监护：系统梳理 2026 年 Anthropic 与 DeepMind 在可解释性上的务实合流（Assistant Axis、情绪向量、NLA、J-lens 全局工作空间与原生单神经元重估），并给出面向 2027 的三项判断与证伪条件。
+                </span>
+              </p>
+            </div>
+          </article>
+
+          <article class="essay-row">
+            <span class="essay-date">2026</span>
+            <div class="essay-content">
+              <h3>
+                <span class="en-only">Why AI Does Not Stay Silent</span>
+                <span class="zh-only">为什么 AI 不会沉默</span>
+              </h3>
+              <p>
+                <span class="en-only">
+                  An extended essay examining conversational alignment, response compulsion, and human–AI relational dynamics.
+                </span>
+                <span class="zh-only">
+                  关于生成式对话对齐、交互惯性与人机关系边界的长篇探讨。
+                </span>
+              </p>
+            </div>
+          </article>
+
+          <article class="essay-row">
+            <span class="essay-date">2025</span>
+            <div class="essay-content">
+              <h3>
+                <span class="en-only">The Historian (历史学家)</span>
+                <span class="zh-only">历史学家</span>
+              </h3>
+              <p>
+                <span class="en-only">
+                  Reflections on historical epistemology, primary sources, and intellectual craft in the era of large language models.
+                </span>
+                <span class="zh-only">
+                  大模型时代下关于史学方法、证据意识与人文智识训练的札记。
+                </span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Footer / Contact -->
+      <footer id="contact" class="site-footer reveal" style="--delay: 360ms;">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-label">
+              <span class="en-only">CORRESPONDENCE &amp; COLLABORATION</span>
+              <span class="zh-only">学术交流与合作联系</span>
+            </p>
+            <p class="footer-note">
+              <span class="en-only">
+                Open to research collaborations in AI alignment, mechanistic interpretability, and student-mentored AI research. Reach out via <a href="https://github.com/simonchenjh98" target="_blank" rel="noopener noreferrer">GitHub</a>, <a href="https://x.com/simonchenjh98" target="_blank" rel="noopener noreferrer">X (@simonchenjh98)</a>, or WeChat column <em>近地空间</em>.
+              </span>
+              <span class="zh-only">
+                欢迎就 AI 对齐、机制可解释性及中学生科研培养探讨实质合作。可通过 <a href="https://github.com/simonchenjh98" target="_blank" rel="noopener noreferrer">GitHub</a>、<a href="https://x.com/simonchenjh98" target="_blank" rel="noopener noreferrer">X (@simonchenjh98)</a> 或公众号「近地空间」联系。
+              </span>
+            </p>
+          </div>
+          <div class="footer-colophon">
+            <p>&copy; 2026 Jihong Chen (陈计宏)</p>
+            <p class="colophon-sub">Updated Dec 2026 &middot; Beijing</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
