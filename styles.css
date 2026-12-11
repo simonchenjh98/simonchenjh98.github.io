@@ -782,6 +782,18 @@ a:hover {
   border-bottom-color: var(--accent);
 }
 
+.entry-top h3 a.inline-demo-link {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--accent);
+  border-bottom: none;
+}
+
+.entry-top h3 a.inline-demo-link:hover {
+  text-decoration: underline;
+}
+
 .entry-role {
   font-family: var(--font-mono);
   font-size: 0.72rem;
